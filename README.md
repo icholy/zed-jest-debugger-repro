@@ -14,3 +14,7 @@ It prints "Debugger attached." and then nothing happens.
 - Run 'Run Example Test' debug config.
 
 Note: if I remove the breakpoint, it works as expected.
+
+### Demo
+
+![](./JestZedBug.gif)
